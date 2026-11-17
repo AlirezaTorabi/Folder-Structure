@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+.coverage
+
+# Electron build outputs
+desktop-app/dist-electron/
+desktop-app/release/
+
+# Dependencies
+desktop-app/node_modules/
